@@ -1,2 +1,4 @@
 implementations/qlearning_blackjack/.venv/
 implementations/cartpole_reinforce.py
+implementations/qlearning_taxi/.venv/
+implementations/qlearning_taxi/uv.lock
