@@ -1,0 +1,12 @@
+[project]
+name = "cartpole-ppo"
+version = "0.1.0"
+description = "PPO implementation in PyTorch for CartPole-v1"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "gymnasium[classic-control]>=0.29.1",
+    "numpy>=1.24.0",
+    "matplotlib>=3.7.0",
+    "torch>=2.0.0"
+]
